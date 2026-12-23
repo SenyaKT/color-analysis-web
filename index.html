@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Personal Color Analysis</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Personal Color Analysis</h1>
+      <p>Find your seasonal palette and see which colors go together.</p>
+    </header>
+    <form id="analysis" hidden>
+      <div id="questions"></div>
+      <section>
+        <h2>Wrist photo (optional)</h2>
+        <label for="photo">Center your inner wrist in natural daylight. Choose a JPG or PNG up to 15 MB.</label>
+        <input id="photo" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png">
+        <p class="note">Your answers and photo are processed on this device. Your result is shown only here.</p>
+      </section>
+      <button id="analyze" type="submit">Show my palette</button>
+    </form>
+    <p id="status" role="status" aria-live="polite">Loading questionnaire...</p>
+    <section id="result" hidden aria-labelledby="season">
+      <h2 id="season" tabindex="-1"></h2>
+      <p id="description"></p>
+      <h3>Your color palette</h3>
+      <div id="palette" class="swatches"></div>
+      <h3>Outfit suggestions</h3>
+      <div id="outfits"></div>
+      <button id="restart" type="button">Start again</button>
+    </section>
+  </main>
+</body>
+</html>
